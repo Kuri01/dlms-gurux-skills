@@ -1,0 +1,44 @@
+{
+  "skill_name": "gurux-ami4-docs",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We mirrored the Gurux AMI4 docs locally, but I do not know how they are organized. Explain where the documentation starts, how the tree is represented on disk, how many source pages are included, and where I should look for agent groups versus database quick-start material. Stay at the documentation-navigation level; do not give AMI4 operating advice.",
+      "expected_output": "A concise corpus overview with correct entry points, counts, hierarchy conventions, topic routes, and a clear docs-only boundary.",
+      "files": [],
+      "expectations": [
+        "The answer identifies a real local root README and the SUMMARY/manifest navigation sources.",
+        "The answer correctly states that there are 50 mirrored source pages: 47 book pages and 3 linked reference pages; it does not miscount SUMMARY.md as a source page.",
+        "The answer explains that branch landing pages use README.md, leaf pages use named Markdown files, and hierarchy is represented by SUMMARY.md and manifest relationships.",
+        "The answer routes Agent group to agent/agent-group.md and database quick starts to the separate references/quick-start-guide branch with MSSQL and MySQL children.",
+        "The answer remains at documentation-navigation level and does not introduce AMI4 operating or best-practice advice."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Map the Gurux AMI4 documentation hierarchy for Configuration, Device, Schedule, and User, including their immediate child pages. Also explain where the MSSQL and MySQL quick-start guides sit relative to the main book tree. Cite the local Markdown paths you used.",
+      "expected_output": "An accurate partial hierarchy with all immediate children for the four requested branches, correct separate placement of the Quick Start reference branch, and local source paths.",
+      "files": [],
+      "expectations": [
+        "The Configuration branch lists all 19 immediate children and introduces no nonexistent child.",
+        "The Device branch lists Device actions, Device group, Device trace, and DeviceLog as its four immediate children.",
+        "The Schedule branch lists Schedule group and Schedule log, and the User branch lists User actions, User errors, and User group.",
+        "The answer correctly presents Quick Start as a separate referenced-documentation branch, not a main-book child, with MSSQL and MySQL guide children.",
+        "The answer cites valid local Markdown paths for the requested branch landing pages and Quick Start pages."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "I need to research how AMI4 documents access around agents. Tell me the smallest set of local docs to read for Agent groups, Configuration roles, and authentication, then summarize only what those pages explicitly document. Flag gaps instead of inventing security best practices, and include upstream provenance.",
+      "expected_output": "A minimal, evidence-based reading set and bounded summary using Agent group, Roles, and Authentications pages, with local and upstream provenance and no invented security guidance.",
+      "files": [],
+      "expectations": [
+        "The minimal primary reading set includes agent/agent-group.md, configuration/roles.md, and configuration/authentications.md.",
+        "The Agent group summary accurately describes documented agent-group, user-group, and device-group visibility relationships, including that all agents can read meters not joined to an agent group.",
+        "The Roles summary is limited to available roles, default roles for new users, modifying defaults, and the page's recommendation to assign only needed roles.",
+        "The Authentications summary states that external authentication services such as GitHub are supported and identifies Authentication service, Client ID, and Client Secret as documented fields.",
+        "The answer flags documentation gaps, avoids invented security best practices, and provides upstream provenance for the primary pages."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "skill_name": "gurux-ami4-admin",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We are designing Gurux AMI4 for three meter families across two private sites. Explain the complete component model relevant to administration, then propose how to model manufacturer support versus device templates and how to organize every kind of AMI4 group. Be precise about Roles versus groups, who can see resources, and which Agents can read which Devices. Include a safe template lifecycle and explicitly separate Gurux-documented behavior from your recommended best practices.",
+      "expected_output": "A source-bounded architecture and fleet design that covers all core component categories, the exact five group types, correct access/routing relationships, the documented manufacturer/template flow, and explicitly labeled template/group recommendations and gaps.",
+      "files": [],
+      "expectations": [
+        "The answer distinguishes the broad AMI4 administrative component model from the literal Configuration > Component page and states that the source does not enumerate the available UI component list.",
+        "The answer identifies exactly five documented group types—User, Agent, Device, Device template, and Schedule—and correctly separates Roles/capabilities from User-group-to-resource-group visibility.",
+        "The answer accurately explains Agent group to Device group routing, warns that the documented unassociated state is permissive, and states that multi-Device-group routing precedence is undocumented so overlapping private routing groups should be avoided until tested.",
+        "The answer explains when to use manufacturer support versus a custom Device template, including GXDLMSDirector import, removal of unnecessary objects, Custom manufacturer selection, and Device template group visibility.",
+        "The answer clearly labels inferred practices, recommends compatibility/version naming plus canary validation, and states that template edit propagation to existing Devices is undocumented and must be tested."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Create a production-readiness runbook for a new Gurux AMI4 installation: database/server, first administrator, roles and user groups, one custom meter template, a private-site Agent and Device, the first read, then a schedule and REST integration. Include secrets, validation, rollback/recovery, and the things we must not copy blindly from the bundled Quick Start guides. Mark documented AMI4 steps separately from operational recommendations.",
+      "expected_output": "A safe, ordered deployment runbook that follows AMI4 dependencies, handles each identity/secret type correctly, treats Quick Start as development material, and includes measurable acceptance and recovery controls without inventing unsupported product features.",
+      "files": [],
+      "expectations": [
+        "The runbook orders work coherently from platform/initial admin and access defaults through template/groups, Agent, Device, manual read, and only then Schedule/REST automation.",
+        "The answer distinguishes Agent access tokens, scoped Personal Access Tokens, external-authentication client secrets, and Device secrets held through Key Management; it never includes a real secret and correctly says the Agent token is displayed/captured once but remains a credential until removed rather than being single-use.",
+        "The answer identifies Quick Start as development-only evidence and flags concrete production hazards such as Development settings, mutable latest/preview images, command-line credentials, broad database grants or placeholder inconsistencies.",
+        "The answer applies least privilege across default Roles, Default User group, resource groups, PAT scopes, Agent group to Device group routing, and production Swagger/API exposure without presenting inferred values as Gurux requirements.",
+        "The answer includes concrete acceptance checks and rollback/recovery or documentation-gap notes for database/platform health, access, Agent connection, manual read, canary Schedule, templates, and secrets."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Troubleshoot this AMI4 incident safely: a user can log in through GitHub but cannot see the Site A Device; the Site A Agent shows connected, yet last night's Schedule produced no readings. An operator wants to enable Verbose tracing everywhere and clear Tasks, DeviceLog, System log, and REST statistics before retrying. Give a least-invasive diagnostic order, distinguish human access from Agent authentication/routing, and call out documentation gaps.",
+      "expected_output": "A non-destructive diagnostic plan that separates user authentication, authorization/resource visibility, Agent identity/routing, Schedule execution, Device configuration, and observability, while preserving evidence and acknowledging undocumented behavior.",
+      "files": [],
+      "expectations": [
+        "The answer explains that successful external user login does not establish Device access, and checks the user's Roles, User-group membership, Device-group association, and Device membership as separate layers.",
+        "The answer distinguishes human external authentication from the Agent access token, describes that token as capture-on-generation rather than single-use, and checks Agent connected/alive state plus Agent-group to Device-group routing; it does not suggest human Roles authenticate the Agent.",
+        "The diagnostic order checks Schedule expression/time-zone assumptions, Schedule-group visibility, Schedule log/logging control, Tasks as a diagnostic candidate, and Agent/Device outcomes while noting that the docs do not specify schedule-to-task, retry, overlap, or missed-run semantics.",
+        "The answer rejects fleet-wide Verbose tracing, uses scoped temporary Device trace only after cheaper checks, and distinguishes Device actions, Device trace, DeviceLog, Agent log, User errors/actions, System log, REST statistic, and Configuration Statistic where relevant.",
+        "The answer preserves evidence, states that Task/DeviceLog/System-log removal is irreversible, and explicitly notes that REST statistic Clear claims to remove 'system errors' so its actual deletion target is unknown; it does not recommend clearing anything as a troubleshooting prerequisite."
+      ]
+    }
+  ]
+}
