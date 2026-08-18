@@ -1,0 +1,520 @@
+{
+  "root_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+  "scraped_at": "2026-08-18T13:47:17+00:00",
+  "book_page_count": 47,
+  "reference_page_count": 3,
+  "asset_count": 1,
+  "attachment_count": 0,
+  "repaired_internal_link_count": 1,
+  "fetch_errors": [],
+  "pages": [
+    {
+      "title": "Gurux.DLMS.AMI4",
+      "url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "kind": "book",
+      "path": "README.md",
+      "parent_url": null,
+      "child_urls": [
+        "https://www.gurux.fi/gurux.dlms.ami4/Agent",
+        "https://www.gurux.fi/gurux.dlms.ami4/config",
+        "https://www.gurux.fi/gurux.dlms.ami4/Device",
+        "https://www.gurux.fi/gurux.dlms.ami4/DeviceTemplate",
+        "https://www.gurux.fi/gurux.dlms.ami4/Extensions",
+        "https://www.gurux.fi/gurux.dlms.ami4/Favorites",
+        "https://www.gurux.fi/gurux.dlms.ami4/Gateway",
+        "https://www.gurux.fi/gurux.dlms.ami4/RestStatistic",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/Report",
+        "https://www.gurux.fi/gurux.dlms.ami4/Schedule",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/Subtotal",
+        "https://www.gurux.fi/gurux.dlms.ami4/SystemLog",
+        "https://www.gurux.fi/gurux.dlms.ami4/Tasks",
+        "https://www.gurux.fi/gurux.dlms.ami4/User"
+      ],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Agent",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/Agent",
+      "kind": "book",
+      "path": "agent/README.md",
+      "parent_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "child_urls": [
+        "https://www.gurux.fi/gurux.dlms.ami4/AgentGroup",
+        "https://www.gurux.fi/gurux.dlms.ami4/AgentLog",
+        "https://www.gurux.fi/agent-configure"
+      ],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Agent group",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/AgentGroup",
+      "kind": "book",
+      "path": "agent/agent-group.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/Agent",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Agent log",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/AgentLog",
+      "kind": "book",
+      "path": "agent/agent-log.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/Agent",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Download and configure the agent",
+      "url": "https://www.gurux.fi/agent-configure",
+      "kind": "book",
+      "path": "agent/download-and-configure-the-agent.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/Agent",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Configuration",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "kind": "book",
+      "path": "configuration/README.md",
+      "parent_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "child_urls": [
+        "https://www.gurux.fi/gurux.dlms.ami4/config/authentications",
+        "https://www.gurux.fi/gurux.dlms.ami4/Config/Block",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/Component",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/cron",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/agent",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/KeyManagement",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/language",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/maintenance",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/Manufacturer",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/Module",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/performance",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/roles",
+        "https://www.gurux.fi/gurux.dlms.ami4/Config/Script",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/security",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/statistic",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/status",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/system",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/Trigger",
+        "https://www.gurux.fi/gurux.dlms.ami4/config/Workflow"
+      ],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Authentications",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/authentications",
+      "kind": "book",
+      "path": "configuration/authentications.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Block",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/Config/Block",
+      "kind": "book",
+      "path": "configuration/block.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Component",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/Component",
+      "kind": "book",
+      "path": "configuration/component.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Cron",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/cron",
+      "kind": "book",
+      "path": "configuration/cron.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Installable agents",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/agent",
+      "kind": "book",
+      "path": "configuration/installable-agents.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Key Management",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/KeyManagement",
+      "kind": "book",
+      "path": "configuration/key-management.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Language",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/language",
+      "kind": "book",
+      "path": "configuration/language.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Maintenance",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/maintenance",
+      "kind": "book",
+      "path": "configuration/maintenance.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Manufacturer",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/Manufacturer",
+      "kind": "book",
+      "path": "configuration/manufacturer.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Module",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/Module",
+      "kind": "book",
+      "path": "configuration/module.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Performance",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/performance",
+      "kind": "book",
+      "path": "configuration/performance.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Roles",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/roles",
+      "kind": "book",
+      "path": "configuration/roles.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Script",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/Config/Script",
+      "kind": "book",
+      "path": "configuration/script.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Security",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/security",
+      "kind": "book",
+      "path": "configuration/security.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Statistic",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/statistic",
+      "kind": "book",
+      "path": "configuration/statistic.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Status",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/status",
+      "kind": "book",
+      "path": "configuration/status.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "System",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/system",
+      "kind": "book",
+      "path": "configuration/system.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Trigger",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/Trigger",
+      "kind": "book",
+      "path": "configuration/trigger.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Workflow",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/Workflow",
+      "kind": "book",
+      "path": "configuration/workflow.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/config",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Device template",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/DeviceTemplate",
+      "kind": "book",
+      "path": "device-template/README.md",
+      "parent_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "child_urls": [
+        "https://www.gurux.fi/gurux.dlms.ami4/DeviceTemplateGroup"
+      ],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Device template group",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/DeviceTemplateGroup",
+      "kind": "book",
+      "path": "device-template/device-template-group.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/DeviceTemplate",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Device",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/Device",
+      "kind": "book",
+      "path": "device/README.md",
+      "parent_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "child_urls": [
+        "https://www.gurux.fi/gurux.dlms.ami4/DeviceAction",
+        "https://www.gurux.fi/gurux.dlms.ami4/DeviceGroup",
+        "https://www.gurux.fi/gurux.dlms.ami4/DeviceTrace",
+        "https://www.gurux.fi/gurux.dlms.ami4/DeviceLog"
+      ],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Device actions",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/DeviceAction",
+      "kind": "book",
+      "path": "device/device-actions.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/Device",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Device group",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/DeviceGroup",
+      "kind": "book",
+      "path": "device/device-group.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/Device",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Device trace",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/DeviceTrace",
+      "kind": "book",
+      "path": "device/device-trace.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/Device",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "DeviceLog",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/DeviceLog",
+      "kind": "book",
+      "path": "device/devicelog.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/Device",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Extensions",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/Extensions",
+      "kind": "book",
+      "path": "extensions.md",
+      "parent_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Favorites",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/Favorites",
+      "kind": "book",
+      "path": "favorites.md",
+      "parent_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Gateway",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/Gateway",
+      "kind": "book",
+      "path": "gateway.md",
+      "parent_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Quick start guide",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/quickstart",
+      "kind": "reference",
+      "path": "references/quick-start-guide/README.md",
+      "parent_url": null,
+      "child_urls": [
+        "https://www.gurux.fi/gurux.dlms.ami4/quickstart/mssql",
+        "https://www.gurux.fi/gurux.dlms.ami4/quickstart/mysql"
+      ],
+      "referred_by_urls": [
+        "https://www.gurux.fi/Gurux.DLMS.AMI4"
+      ]
+    },
+    {
+      "title": "Quick start guide for MSSQL",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/quickstart/mssql",
+      "kind": "reference",
+      "path": "references/quick-start-guide/quick-start-guide-for-mssql.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/quickstart",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Quick start guide for MySQL",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/quickstart/mysql",
+      "kind": "reference",
+      "path": "references/quick-start-guide/quick-start-guide-for-mysql.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/quickstart",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Report",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/Report",
+      "kind": "book",
+      "path": "report.md",
+      "parent_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "REST statistic",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/RestStatistic",
+      "kind": "book",
+      "path": "rest-statistic.md",
+      "parent_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Schedule",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/Schedule",
+      "kind": "book",
+      "path": "schedule/README.md",
+      "parent_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "child_urls": [
+        "https://www.gurux.fi/gurux.dlms.ami4/ScheduleGroup",
+        "https://www.gurux.fi/gurux.dlms.ami4/ScheduleLog"
+      ],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Schedule group",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/ScheduleGroup",
+      "kind": "book",
+      "path": "schedule/schedule-group.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/Schedule",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Schedule log",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/ScheduleLog",
+      "kind": "book",
+      "path": "schedule/schedule-log.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/Schedule",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Subtotal",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/config/Subtotal",
+      "kind": "book",
+      "path": "subtotal.md",
+      "parent_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "System log",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/SystemLog",
+      "kind": "book",
+      "path": "system-log.md",
+      "parent_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "Tasks",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/Tasks",
+      "kind": "book",
+      "path": "tasks.md",
+      "parent_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "User",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/User",
+      "kind": "book",
+      "path": "user/README.md",
+      "parent_url": "https://www.gurux.fi/Gurux.DLMS.AMI4",
+      "child_urls": [
+        "https://www.gurux.fi/gurux.dlms.ami4/UserAction",
+        "https://www.gurux.fi/gurux.dlms.ami4/UserError",
+        "https://www.gurux.fi/Gurux.DLMS.Ami4/UserGroup"
+      ],
+      "referred_by_urls": []
+    },
+    {
+      "title": "User actions",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/UserAction",
+      "kind": "book",
+      "path": "user/user-actions.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/User",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "User errors",
+      "url": "https://www.gurux.fi/gurux.dlms.ami4/UserError",
+      "kind": "book",
+      "path": "user/user-errors.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/User",
+      "child_urls": [],
+      "referred_by_urls": []
+    },
+    {
+      "title": "User group",
+      "url": "https://www.gurux.fi/Gurux.DLMS.Ami4/UserGroup",
+      "kind": "book",
+      "path": "user/user-group.md",
+      "parent_url": "https://www.gurux.fi/gurux.dlms.ami4/User",
+      "child_urls": [],
+      "referred_by_urls": []
+    }
+  ]
+}
